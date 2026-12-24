@@ -64,24 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Paint Color HQ is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+Paint Color HQ is a paint color reference and cross-brand matching site built by founder Philip Cameron. It catalogs colors from brands including Sherwin-Williams, Benjamin Moore, Behr, PPG, Valspar, Farrow & Ball and RAL, listing hex and RGB values, estimated LRV and undertone for each, and scores cross-brand matches with CIEDE2000. It publishes a free, keyless REST API (described by an OpenAPI document) for looking up paint colors by name or number and finding the closest matches to any hex value, plus a remote MCP server and an llms.txt index. Free API use requires a visible link back to paintcolorhq.com under its API terms.
 
-**Areas:** Company
+**Areas:** Company · Paint Colors · Color Matching · Color Science · Home Improvement · Interior Design · MCP · Free API
 
 ## Paint Color HQ on APIs.io
 
 Everything profiled for Paint Color HQ is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paintcolorhq-com/](https://apis.io/providers/paintcolorhq-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Paint Color HQ Colors API](https://apis.io/apis/paintcolorhq-com/paintcolorhq-com-colors-api/) — The Colors API from Paint Color HQ, for colors.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Paint Color HQ Agentic Access](https://apis.io/agentic-access/paintcolorhq-com/paintcolorhq-com-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [ColorMatchResponse](https://apis.io/schemas/paintcolorhq-com/paintcolorhq-com-color-match-response/)
+- [ColorSearchResponse](https://apis.io/schemas/paintcolorhq-com/paintcolorhq-com-color-search-response/)
+- [HexNearestResponse](https://apis.io/schemas/paintcolorhq-com/paintcolorhq-com-hex-nearest-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Paintcolorhq Com Context](https://apis.io/jsonld/paintcolorhq-com/paintcolorhq-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Paint Color HQ Openapi Overlay](https://apis.io/overlays/paintcolorhq-com/paintcolorhq-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Paint Color HQ API Rules](https://apis.io/rules/paintcolorhq-com/paintcolorhq-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Paint Color HQ Authentication](https://apis.io/security/paintcolorhq-com/paintcolorhq-com-authentication/)
+- [Paint Color HQ Domain Security](https://apis.io/security/paintcolorhq-com/paintcolorhq-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Paint Color HQ Plans Pricing](https://apis.io/plans/paintcolorhq-com/paintcolorhq-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Paint Color HQ Rate Limits](https://apis.io/rate-limits/paintcolorhq-com/paintcolorhq-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.paintcolorhq.com)
+- [Website](https://www.paintcolorhq.com/)
 - [Documentation](https://www.paintcolorhq.com/api)
+- [Support](https://www.paintcolorhq.com/contact)
+- [Blog](https://www.paintcolorhq.com/blog)
+- [Terms of service](https://www.paintcolorhq.com/terms)
+- [Privacy policy](https://www.paintcolorhq.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/paintcolorhq-com/](https://apis.io/providers/paintcolorhq-com/).
+**Kin Score 52.5** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 66.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 43.0 |
+
+**Agent readiness 42.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paintcolorhq-com/](https://apis.io/providers/paintcolorhq-com/).
 
 ## How this profile is made
 
